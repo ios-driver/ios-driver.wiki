@@ -1,56 +1,56 @@
-* /session/:sessionId/screensize
+#### /session/:sessionId/screensize
 
     GET
     Returns Dimension
 
-* /session/:sessionId/ios-driver/configure/command/:command
+#### /session/:sessionId/ios-driver/configure/command/:command
 
     POST { 'nativeEvents': Boolean }
 
-* /session/:sessionId/ios-driver/configure/command/:command
+#### /session/:sessionId/ios-driver/configure/command/:command
 
     GET
     Returns Dictionary<String, String>
 
-* /session/:sessionId/element/:reference/tree
+#### /session/:sessionId/element/:reference/tree
 
     GET
     Returns String (complex json object)
 
-* /session/:sessionId/uiaTarget/:reference/dragfromtoforduration
+#### /session/:sessionId/uiaTarget/:reference/dragfromtoforduration
 
     POST { 'fromX': Int, 'fromY': Int, 'toX': Int, 'toY': Int, 'duration': Number (seconds) }
 
-* /session/:sessionId/uiaTarget/:reference/pinchclosefromtoforduration
+#### /session/:sessionId/uiaTarget/:reference/pinchclosefromtoforduration
 
     POST { 'fromX': Int, 'fromY': Int, 'toX': Int, 'toY': Int, 'duration': Number (seconds) }
 
-* /session/:sessionId/uiaTarget/:reference/pinchopenfromtoforduration
+#### /session/:sessionId/uiaTarget/:reference/pinchopenfromtoforduration
 
     POST { 'fromX': Int, 'fromY': Int, 'toX': Int, 'toY': Int, 'duration': Number (seconds) }
 
-* /session/:sessionId/uiaElement/:reference/touchAndHold
+#### /session/:sessionId/uiaElement/:reference/touchAndHold
 
     POST { 'duration': Number (seconds) }
 
-* /session/:sessionId/uiaElement/:reference/twoFingerTap
+#### /session/:sessionId/uiaElement/:reference/twoFingerTap
 
     POST
 
-* /session/:sessionId/uiaElement/:reference/flickInsideWithOption
+#### /session/:sessionId/uiaElement/:reference/flickInsideWithOption
 
     POST { 'xstart': Integer, 'ystart': Integer, 'xend': Integer, 'yend': Integer, 'touchCount': Integer }
 
-* /session/:sessionId/uiaElement/:reference/scroll
+#### /session/:sessionId/uiaElement/:reference/scroll
 
     POST { 'direction':<optional> Enum(up,down,left,right) , 'name': <optional> String ElementWithName, 'predicateString': <optional> String ScrollToElementWithPredicate  }
 
-* /session/:sessionId/uiaElement/:reference/getWheelValue
+#### /session/:sessionId/uiaElement/:reference/getWheelValue
 
     GET
     Returns String
 
-* /session/:sessionId/uiaElement/:reference/value
+#### /session/:sessionId/uiaElement/:reference/value
 
     POST {  'value': String }
 
