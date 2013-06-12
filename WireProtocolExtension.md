@@ -33,6 +33,24 @@
 
     POST { 'duration': Number (seconds) }
 
+* /session/:sessionId/uiaElement/:reference/twoFingerTap
+
+    POST
+
+* /session/:sessionId/uiaElement/:reference/flickInsideWithOption
+
+    POST { 'xstart': Integer, 'ystart': Integer, 'xend': Integer, 'yend': Integer, 'touchCount': Integer }
+
+* /session/:sessionId/uiaElement/:reference/scroll
+
+    POST { 'direction':<optional> Enum(up,down,left,right) , 'name': <optional> String ElementWithName, 'predicateString': <optional> String ScrollToElementWithPredicate  }
+
+* /session/:sessionId/uiaElement/:reference/getWheelValue
+
+    GET
+    Returns String
+
+
 
 
 Deprecated
@@ -43,3 +61,7 @@ Deprecated
 /session/:sessionId/uiaTarget/:reference/rect
 /session/:sessionId/element/:reference/cancel
 /session/:sessionId/element/:reference/default
+/session/:sessionId/uiaElement/:reference/getGroups
+/session/:sessionId/uiaElement/:reference/getCells
+/session/:sessionId/uiaElement/:reference/getVisibleCells
+/session/:sessionId/uiaElement/:reference/getWheels
