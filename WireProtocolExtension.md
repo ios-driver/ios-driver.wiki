@@ -54,7 +54,7 @@
 
     POST {  'value': String }
 
-Deprecated
+### Deprecated
 * /session/:sessionId/element/:reference/rect
 * /session/:sessionId/uiaApplication/:reference/keyboard
 * /session/:sessionId/tap/:reference
