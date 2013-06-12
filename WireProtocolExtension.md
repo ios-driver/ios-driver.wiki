@@ -1,28 +1,36 @@
-/session/:sessionId/screensize
+* /session/:sessionId/screensize
+
     GET
     Returns Dimension
 
-/session/:sessionId/ios-driver/configure/command/:command
+* /session/:sessionId/ios-driver/configure/command/:command
+
     POST { 'nativeEvents': Boolean }
 
-/session/:sessionId/ios-driver/configure/command/:command
+* /session/:sessionId/ios-driver/configure/command/:command
+
     GET
     Returns Dictionary<String, String>
 
-/session/:sessionId/element/:reference/tree
+* /session/:sessionId/element/:reference/tree
+
     GET
     Returns String (complex json object)
 
-/session/:sessionId/uiaTarget/:reference/dragfromtoforduration
+* /session/:sessionId/uiaTarget/:reference/dragfromtoforduration
+
     POST { 'fromX': Int, 'fromY': Int, 'toX': Int, 'toY': Int, 'duration': Number (seconds) }
 
-/session/:sessionId/uiaTarget/:reference/pinchclosefromtoforduration
+* /session/:sessionId/uiaTarget/:reference/pinchclosefromtoforduration
+
     POST { 'fromX': Int, 'fromY': Int, 'toX': Int, 'toY': Int, 'duration': Number (seconds) }
 
-/session/:sessionId/uiaTarget/:reference/pinchopenfromtoforduration
+* /session/:sessionId/uiaTarget/:reference/pinchopenfromtoforduration
+
     POST { 'fromX': Int, 'fromY': Int, 'toX': Int, 'toY': Int, 'duration': Number (seconds) }
 
-/session/:sessionId/uiaElement/:reference/touchAndHold
+* /session/:sessionId/uiaElement/:reference/touchAndHold
+
     POST { 'duration': Number (seconds) }
 
 
