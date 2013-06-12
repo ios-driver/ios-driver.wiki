@@ -50,8 +50,9 @@
     GET
     Returns String
 
+* /session/:sessionId/uiaElement/:reference/value
 
-
+    POST {  'value': String }
 
 Deprecated
 /session/:sessionId/element/:reference/rect
@@ -65,3 +66,4 @@ Deprecated
 /session/:sessionId/uiaElement/:reference/getCells
 /session/:sessionId/uiaElement/:reference/getVisibleCells
 /session/:sessionId/uiaElement/:reference/getWheels
+/session/:sessionId/uiaElement/:reference/setSwitchValue
