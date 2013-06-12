@@ -55,15 +55,15 @@
     POST {  'value': String }
 
 Deprecated
-/session/:sessionId/element/:reference/rect
-/session/:sessionId/uiaApplication/:reference/keyboard
-/session/:sessionId/tap/:reference
-/session/:sessionId/uiaElement/:reference/doubleTap
-/session/:sessionId/uiaTarget/:reference/rect
-/session/:sessionId/element/:reference/cancel
-/session/:sessionId/element/:reference/default
-/session/:sessionId/uiaElement/:reference/getGroups
-/session/:sessionId/uiaElement/:reference/getCells
-/session/:sessionId/uiaElement/:reference/getVisibleCells
-/session/:sessionId/uiaElement/:reference/getWheels
-/session/:sessionId/uiaElement/:reference/setSwitchValue
+* /session/:sessionId/element/:reference/rect
+* /session/:sessionId/uiaApplication/:reference/keyboard
+* /session/:sessionId/tap/:reference
+* /session/:sessionId/uiaElement/:reference/doubleTap
+* /session/:sessionId/uiaTarget/:reference/rect
+* /session/:sessionId/element/:reference/cancel
+* /session/:sessionId/element/:reference/default
+* /session/:sessionId/uiaElement/:reference/getGroups
+* /session/:sessionId/uiaElement/:reference/getCells
+* /session/:sessionId/uiaElement/:reference/getVisibleCells
+* /session/:sessionId/uiaElement/:reference/getWheels
+* /session/:sessionId/uiaElement/:reference/setSwitchValue
