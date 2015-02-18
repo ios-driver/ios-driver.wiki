@@ -4,7 +4,7 @@
 - xCode: 6.1
 - IntelliJ Community Edition (https://www.jetbrains.com/idea/download/)
 
-### How To Install Ios-driver environment
+### How to install ios-driver environment
 1. Clone the ios-driver repository
 Open the terminal, then run this command:
 
