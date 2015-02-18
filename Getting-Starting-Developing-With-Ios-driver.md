@@ -1,4 +1,4 @@
-### Tested Software
+### Tested software
 - OS: MacOS X, 10.10.1 or 10.10.2
 - Java: 1.7 or 1.8
 - xCode: 6.1
