@@ -95,19 +95,26 @@ To do in IntelliJ, right click the java folder (src/test/java), select “New”
 	} 
 
 **Run your test:**
-    Start the server:
-			in command line: 
-				> java -jar <path_to_jar_here_from_source> -port 5555
-				port is optional, will default to 5555
-			in intellij:
-				to set up:
-					open the ios-driver project in IntelliJ
-					click ‘run’ > ‘edit configurations’
-						in Run/Debug Configurations, click ‘+’ > ‘Applications’
-						Name: ‘iOS-driver-server’
-						Main class: Click ‘…’, in ‘Choose main class’, click ‘IOSServer’
-						Use class path of module: in the dropdown, click ‘iso-server'
-				once set up, click run in the top right next to ‘iOS-driver-server’
+
+1. Start the server:
+
+   *In Terminal:*
+
+   `java -jar <path_to_jar_here_from_source> -port 5555`
+
+   (port is optional, will default to 5555)
+
+   *In intellij:*
+
+    Back to ios-driver project in IntelliJ:
+
+    * click ‘run’ > ‘edit configurations’
+    * In Run/Debug Configurations, click ‘+’ > ‘Applications’
+    * Name: ‘iOS-driver-server’
+    * Main class: Click ‘…’, in ‘Choose main class’, click ‘IOSServer’
+    * Use class path of module: in the dropdown, click ‘iso-server'
+
+once set up, click run in the top right next to ‘iOS-driver-server’
 		Once the server is started:
 			go to the sample test project created above
 			make sure on this line that the port matches the server port
