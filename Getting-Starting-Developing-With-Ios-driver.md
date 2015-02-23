@@ -11,8 +11,8 @@ How to install Maven:
 - Install Maven:
          `brew install maven`
 
-### How to install ios-driver environment
-1. Clone the ios-driver repository
+### How to install IOS-driver environment
+1. Clone the IOS-driver repository
 Open the terminal, then run this command:
 
     `git clone https://github.com/ios-driver/ios-driver.git`
