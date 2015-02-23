@@ -43,21 +43,22 @@ Still in cloned IOS-driver folder. Run:
 ### Setting up an development environment (IntelliJ) ###
 
    In IntelliJ
-      * Open the existed project
-      * navigate to the root folder where you clone ios-driver repository
-      * open the root folder
 
-   Set up SDK:
-      * Right click root folder of ios-driver project in navigation window > click ‘Open Module Settings F4’
-      * In the Project Structure Window, on the left side, click ‘SDKs’
-      * Press ‘+’, under ‘Add new SDK’, select ‘JDKs’
+   * Open the existed project 
+   * navigate to the root folder where you clone ios-driver repository
+   * open the root folder
 
-        It should default to /Library/Java/JavaVirtualMachines/jdk1.x.x_xx.jdk/Contents/Home (ex: jdk1.7.0.51.jdk)
-        If a notification pops up with auto-import, select ‘enable auto-import’
+Set up SDK:
+   * Right click root folder of ios-driver project in navigation window > click ‘Open Module Settings F4’
+   * In the Project Structure Window, on the left side, click ‘SDKs’
+   * Press ‘+’, under ‘Add new SDK’, select ‘JDKs’
 
-   Set up to run the server in IntelliJ:
-      * click ‘run’ > ‘edit configurations’
-      * In Run/Debug Configurations, click ‘+’ > ‘Applications’
-      * Name: ‘iOS-driver-server’
-      * Main class: Click ‘…’, in ‘Choose main class’, click ‘IOSServer’
-      * Use class path of module: in the dropdown, click ‘iso-server'
+   It should default to /Library/Java/JavaVirtualMachines/jdk1.x.x_xx.jdk/Contents/Home (ex: jdk1.7.0.51.jdk)
+   If a notification pops up with auto-import, select ‘enable auto-import’
+
+Set up to run the server in IntelliJ:
+   * click ‘run’ > ‘edit configurations’
+   * In Run/Debug Configurations, click ‘+’ > ‘Applications’
+   * Name: ‘iOS-driver-server’
+   * Main class: Click ‘…’, in ‘Choose main class’, click ‘IOSServer’
+   * Use class path of module: in the dropdown, click ‘iso-server'
