@@ -32,7 +32,7 @@ Still in cloned IOS-driver folder. Run:
 
     `mvn package -DskipTests=true`
 
-    `java -jar server/target/ios-server-standalone-*-with-dependencies.jar` -port 5555
+    `java -jar server/target/ios-server-standalone-*-with-dependencies.jar -port 5555`
 
    (You can go into server/target/ to get a exact name of the file)
 
