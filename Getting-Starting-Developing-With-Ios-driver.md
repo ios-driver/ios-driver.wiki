@@ -131,7 +131,7 @@ To do in IntelliJ, right click the java folder (src/test/java), select “New”
 		}
 	} 
 
-#### Start the server (2 ways) ####
+** Start the server (2 ways) **
 
    *In Terminal:*
 
@@ -143,7 +143,7 @@ To do in IntelliJ, right click the java folder (src/test/java), select “New”
 
   Choose ‘iOS-driver-server’ and click run or debug.
 
-#### Once the server is started: ####
+** Once the server is started: **
  * run the SampleTest
  * output of the console should be:
  `ios driver's title: Home | The University of Texas at Austin`
