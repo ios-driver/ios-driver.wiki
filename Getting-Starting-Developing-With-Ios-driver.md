@@ -40,7 +40,7 @@ Still in cloned IOS-driver folder. Run:
 
    In a browser: http://localhost:5555/wd/hub/status
 
-4. Setting up an development environment (IntelliJ):
+### Setting up an development environment (IntelliJ) ###
 
    In IntelliJ
       * Open the existed project
